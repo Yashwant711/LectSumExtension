@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Live Multimodal Video/Meeting Copilot",
+  "version": "1.0.0",
+  "description": "Timestamp-aware multimodal RAG assistant indexing live tab audio and screen OCR.",
+  "permissions": [
+    "sidePanel",
+    "tabCapture",
+    "offscreen",
+    "activeTab",
+    "tabs",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "action": {
+    "default_title": "Open Multimodal RAG Sidepanel"
+  }
+}
